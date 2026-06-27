@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Sweet Delight</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .checkout-container { padding: 120px 20px 80px; max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .cart-summary { background: var(--light-bg); padding: 30px; border-radius: 15px; box-shadow: var(--shadow); }
+        .cart-item { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(0,0,0,0.1); padding: 15px 0; }
+        body.dark-mode .cart-item { border-color: rgba(255,255,255,0.1); }
+        .cart-item h4 { margin: 0; }
+        .cart-total { margin-top: 20px; font-size: 1.5rem; font-weight: 700; text-align: right; color: var(--primary); }
+        .empty-cart { text-align: center; padding: 40px; opacity: 0.6; }
+        .checkout-form { background: var(--light-bg); padding: 30px; border-radius: 15px; box-shadow: var(--shadow); }
+        .checkout-form h2 { margin-bottom: 20px; color: var(--primary); }
+        .payment-methods { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+        .payment-methods label { display: flex; align-items: center; gap: 10px; cursor: pointer; padding: 10px; border: 1px solid rgba(0,0,0,0.1); border-radius: 8px; }
+        body.dark-mode .payment-methods label { border-color: rgba(255,255,255,0.1); }
+        @media(max-width: 768px) { .checkout-container { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <!-- Simple Nav -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-cake-candles"></i> Sweet Delight</a>
+            <a href="index.html" class="btn btn-outline" style="padding: 8px 20px;">Back to Shop</a>
+        </div>
+    </header>
+
+    <div class="checkout-container">
+        <!-- Order Summary -->
+        <div class="cart-summary fade-in-left appear">
+            <h2>Order Summary</h2>
+            <div id="cart-items-container">
+                <!-- Items injected by JS -->
+            </div>
+            <div class="cart-total">
+                Total: $<span id="total-price">0.00</span>
+            </div>
+        </div>
+
+        <!-- Checkout Form -->
+        <div class="checkout-form fade-in-right appear">
+            <h2>Shipping & Payment</h2>
+            <form id="final-checkout-form">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="input-group">
+                    <label>Delivery Address</label>
+                    <textarea rows="3" required></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Phone Number</label>
+                        <input type="tel" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Delivery Time</label>
+                        <select required>
+                            <option value="">Select Time</option>
+                            <option>Morning (9AM - 12PM)</option>
+                            <option>Afternoon (12PM - 4PM)</option>
+                            <option>Evening (4PM - 8PM)</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <h3 class="mt-4 mb-2" style="margin-bottom: 10px;">Payment Method</h3>
+                <div class="payment-methods">
+                    <label><input type="radio" name="payment" required checked> Credit/Debit Card</label>
+                    <label><input type="radio" name="payment" required> UPI</label>
+                    <label><input type="radio" name="payment" required> Net Banking</label>
+                    <label><input type="radio" name="payment" required> Cash on Delivery</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Place Order</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Apply theme if dark mode is active
+            if (localStorage.getItem('theme') === 'dark') {
+                document.body.classList.add('dark-mode');
+            }
+
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const container = document.getElementById('cart-items-container');
+            const totalEl = document.getElementById('total-price');
+            
+            if (cart.length === 0) {
+                container.innerHTML = '<div class="empty-cart">Your cart is empty.</div>';
+            } else {
+                let total = 0;
+                cart.forEach(item => {
+                    const itemTotal = item.price * item.quantity;
+                    total += itemTotal;
+                    container.innerHTML += `
+                        <div class="cart-item">
+                            <div>
+                                <h4>${item.name}</h4>
+                                <small>Qty: ${item.quantity}</small>
+                            </div>
+                            <div>$${itemTotal.toFixed(2)}</div>
+                        </div>
+                    `;
+                });
+                totalEl.innerText = total.toFixed(2);
+            }
+
+            document.getElementById('final-checkout-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                if(cart.length === 0) {
+                    alert('Your cart is empty!');
+                    return;
+                }
+                alert('Order placed successfully! Thank you for choosing Sweet Delight.');
+                localStorage.removeItem('cart');
+                window.location.href = 'index.html';
+            });
+        });
+    </script>
+</body>
+</html>

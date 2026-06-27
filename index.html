@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sweet Delight Cake Shop - Freshly Baked Happiness for Every Occasion. We offer premium cakes for weddings, birthdays, and special events.">
+    <title>Sweet Delight Cake Shop</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+    
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-cake-candles"></i> Sweet Delight
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#categories">Categories</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="checkout.html" class="cart-btn" aria-label="Shopping Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </a>
+                <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text fade-in-up">
+                <h1>Freshly Baked Happiness for Every Occasion</h1>
+                <p>Artisan cakes, handcrafted with love and the finest ingredients to make your special moments unforgettable.</p>
+                <div class="hero-buttons">
+                    <a href="#custom-order" class="btn btn-primary">Order Now</a>
+                    <a href="#menu" class="btn btn-secondary">Explore Cakes</a>
+                </div>
+            </div>
+        </div>
+        <!-- Floating Elements -->
+        <i class="fa-solid fa-cookie-bite floating-icon icon-1"></i>
+        <i class="fa-solid fa-ice-cream floating-icon icon-2"></i>
+        <i class="fa-solid fa-stroopwafel floating-icon icon-3"></i>
+        
+        <!-- Wave Divider -->
+        <div class="custom-shape-divider-bottom-1688647035">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about section-padding">
+        <div class="container about-container">
+            <div class="about-image fade-in-left">
+                <img src="https://images.unsplash.com/photo-1557308536-ee471ef2c390?auto=format&fit=crop&w=800&q=80" alt="Baker decorating cake">
+            </div>
+            <div class="about-text fade-in-right">
+                <h2 class="section-title">About Our Bakery</h2>
+                <p>Welcome to Sweet Delight Cake Shop, where baking is not just a profession, but a passion. Founded with a vision to deliver joy, we have been crafting exquisite cakes for over <strong>10 years</strong>.</p>
+                <p>We pride ourselves on using only the highest quality, fresh ingredients. Every cake is handcrafted by our experienced chefs, ensuring fresh baking daily for 100% customer satisfaction.</p>
+                <a href="#team" class="btn btn-outline">Meet Our Chefs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Cakes Section -->
+    <section id="menu" class="menu section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <h2 class="section-title">Featured Cakes</h2>
+                <p>Our most loved creations, freshly baked for you.</p>
+            </div>
+            <div class="grid-3 product-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card fade-in-up">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Chocolate Truffle Cake">
+                    </div>
+                    <div class="card-content">
+                        <h3>Chocolate Truffle</h3>
+                        <p class="description">Rich, dark chocolate layers with silky truffle frosting.</p>
+                        <div class="card-meta">
+                            <span class="price">$45.00</span>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="1" data-name="Chocolate Truffle" data-price="45.00">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="product-card fade-in-up delay-1">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285e5f3?auto=format&fit=crop&w=600&q=80" alt="Strawberry Delight">
+                    </div>
+                    <div class="card-content">
+                        <h3>Strawberry Delight</h3>
+                        <p class="description">Vanilla sponge layered with fresh strawberries and cream.</p>
+                        <div class="card-meta">
+                            <span class="price">$50.00</span>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="2" data-name="Strawberry Delight" data-price="50.00">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="product-card fade-in-up delay-2">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=600&q=80" alt="Red Velvet Cake">
+                    </div>
+                    <div class="card-content">
+                        <h3>Red Velvet Classic</h3>
+                        <p class="description">Classic red velvet with smooth cream cheese frosting.</p>
+                        <div class="card-meta">
+                            <span class="price">$55.00</span>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="3" data-name="Red Velvet Classic" data-price="55.00">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories section-padding">
+        <div class="container">
+            <h2 class="section-title text-center fade-in-up">Explore by Category</h2>
+            <div class="category-grid">
+                <div class="cat-item fade-in-up"><i class="fa-solid fa-cake-candles"></i> Birthday Cakes</div>
+                <div class="cat-item fade-in-up delay-1"><i class="fa-solid fa-ring"></i> Wedding Cakes</div>
+                <div class="cat-item fade-in-up delay-2"><i class="fa-solid fa-heart"></i> Anniversary Cakes</div>
+                <div class="cat-item fade-in-up"><i class="fa-solid fa-cookie"></i> Chocolate Cakes</div>
+                <div class="cat-item fade-in-up delay-1"><i class="fa-solid fa-apple-whole"></i> Fruit Cakes</div>
+                <div class="cat-item fade-in-up delay-2"><i class="fa-solid fa-muffin"></i> Cupcakes</div>
+                <div class="cat-item fade-in-up"><i class="fa-solid fa-cheese"></i> Cheesecakes</div>
+                <div class="cat-item fade-in-up delay-1"><i class="fa-solid fa-wand-magic-sparkles"></i> Custom Cakes</div>
+                <div class="cat-item fade-in-up delay-2"><i class="fa-solid fa-child"></i> Kids Theme Cakes</div>
+                <div class="cat-item fade-in-up"><i class="fa-solid fa-camera"></i> Photo Cakes</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="offers section-padding">
+        <div class="container">
+            <div class="offer-banner fade-in-up">
+                <div class="offer-text">
+                    <h2>Weekend Festival Offer!</h2>
+                    <p>Get 20% off on all Fruit Cakes this weekend. Use code:</p>
+                    <div class="coupon-code">FRUIT20</div>
+                    <p class="limited-time">Limited Time Offer</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1559620192-032c4bc4674e?auto=format&fit=crop&w=400&q=80" alt="Fruit Cake">
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Cake Order Section -->
+    <section id="custom-order" class="custom-order section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <h2 class="section-title">Design Your Custom Cake</h2>
+                <p>Bring your dream cake to life. Fill out the details below.</p>
+            </div>
+            <form id="custom-form" class="cake-form fade-in-up">
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Flavor</label>
+                        <select required>
+                            <option value="">Choose Flavor</option>
+                            <option>Vanilla</option>
+                            <option>Chocolate</option>
+                            <option>Red Velvet</option>
+                            <option>Butterscotch</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Size (lbs)</label>
+                        <input type="number" min="1" max="20" required placeholder="e.g. 2">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Shape</label>
+                        <select required>
+                            <option value="">Choose Shape</option>
+                            <option>Round</option>
+                            <option>Square</option>
+                            <option>Heart</option>
+                            <option>Tiered</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Color Theme</label>
+                        <input type="text" placeholder="e.g. Pastel Pink and White">
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>Message on Cake</label>
+                    <input type="text" placeholder="Happy Birthday...">
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Delivery Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Reference Image</label>
+                        <input type="file" accept="image/*">
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Request Custom Quote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container stats-grid">
+            <div class="stat-item fade-in-up">
+                <i class="fa-solid fa-users"></i>
+                <h3 class="counter" data-target="10000">0</h3>
+                <p>Happy Customers</p>
+            </div>
+            <div class="stat-item fade-in-up delay-1">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3 class="counter" data-target="5000">0</h3>
+                <p>Cakes Delivered</p>
+            </div>
+            <div class="stat-item fade-in-up delay-2">
+                <i class="fa-solid fa-award"></i>
+                <h3 class="counter" data-target="10">0</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item fade-in-up delay-3">
+                <i class="fa-solid fa-layer-group"></i>
+                <h3 class="counter" data-target="50">0</h3>
+                <p>Cake Varieties</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center fade-in-up">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card fade-in-up">
+                    <i class="fa-solid fa-leaf"></i>
+                    <h4>Fresh Ingredients</h4>
+                </div>
+                <div class="feature-card fade-in-up delay-1">
+                    <i class="fa-solid fa-truck"></i>
+                    <h4>Same-Day Delivery</h4>
+                </div>
+                <div class="feature-card fade-in-up delay-2">
+                    <i class="fa-solid fa-tag"></i>
+                    <h4>Affordable Prices</h4>
+                </div>
+                <div class="feature-card fade-in-up">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <h4>Custom Designs</h4>
+                </div>
+                <div class="feature-card fade-in-up delay-1">
+                    <i class="fa-solid fa-hat-wizard"></i>
+                    <h4>Experienced Chefs</h4>
+                </div>
+                <div class="feature-card fade-in-up delay-2">
+                    <i class="fa-solid fa-face-smile"></i>
+                    <h4>100% Satisfaction</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team section-padding">
+        <div class="container">
+            <h2 class="section-title text-center fade-in-up">Our Master Bakers</h2>
+            <div class="team-grid">
+                <div class="team-member fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=400&q=80" alt="Chef Alex">
+                    <h4>Alex Carter</h4>
+                    <p>Head Pastry Chef</p>
+                </div>
+                <div class="team-member fade-in-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=400&q=80" alt="Chef Sarah">
+                    <h4>Sarah Lee</h4>
+                    <p>Cake Decorator</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & FAQ Section -->
+    <section id="contact" class="contact section-padding bg-light">
+        <div class="container contact-grid">
+            
+            <div class="contact-info fade-in-left">
+                <h2 class="section-title">Get in Touch</h2>
+                <ul class="info-list">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Bakery Street, Sweet Town</li>
+                    <li><i class="fa-solid fa-phone"></i> +1 234 567 8900</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@sweetdelight.com</li>
+                    <li><i class="fa-regular fa-clock"></i> Mon-Sun: 8:00 AM - 10:00 PM</li>
+                </ul>
+                <div class="map-container">
+                    <iframe src="https://maps.google.com/maps?q=19.4352058,-99.1411984,&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="faq-form fade-in-right">
+                <h2 class="section-title">Send a Message</h2>
+                <form id="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Phone Number">
+                    <textarea rows="4" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+
+                <h3 class="mt-4">FAQ</h3>
+                <div class="accordion">
+                    <div class="acc-item">
+                        <button class="acc-header">Do you offer vegan cakes? <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="acc-content"><p>Yes, we have a variety of vegan options available for custom order.</p></div>
+                    </div>
+                    <div class="acc-item">
+                        <button class="acc-header">How far in advance should I order? <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="acc-content"><p>For regular cakes, 24 hours. For tiered or custom cakes, at least 1 week.</p></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3><i class="fa-solid fa-cake-candles"></i> Sweet Delight</h3>
+                <p>Bringing happiness to your table, one slice at a time.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+            <div class="footer-col newsletter">
+                <h4>Newsletter</h4>
+                <form>
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sweet Delight Cake Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
